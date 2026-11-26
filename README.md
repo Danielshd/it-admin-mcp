@@ -191,6 +191,7 @@ tests/               # pytest + respx, one file per module
 - **OAuth for Okta.** An Okta API service app with scoped `okta.*.read` permissions is stricter than an SSWS token.
 - **More systems:** Google Workspace (Admin SDK), Slack, Microsoft Entra ID.
 - **Write actions** (unlock user, reset MFA) only behind an explicit human approval step.
+- **MCP SDK 2.x.** The server uses the stable 1.x SDK (`mcp<2`). Version 2 renamed `FastMCP` to `MCPServer`; migrating is a small, deliberate change.
 
 ## License
 
